@@ -32,7 +32,7 @@ Welcome to the **Laravel Shopping Cart** project documentation! This is a modern
 - ✅ Database cloud-based với Aiven MySQL
 
 **🔗 Thông tin dự án:**
-- **Live Demo:**
+- **Live Demo:**https://mywebb-production.up.railway.app/
 - **GitHub Repository:** [BBangNguyen/mywebb](https://github.com/BBangNguyen/mywebb)
 - **Production Host:** Railway Platform
 - **Database:** Aiven MySQL Cloud
