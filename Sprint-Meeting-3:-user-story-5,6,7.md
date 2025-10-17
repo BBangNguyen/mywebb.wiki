@@ -407,7 +407,7 @@ User → URL → Route → Controller → Model → Database
 
 **Dự án:** Laravel Shopping Cart  
 **GitHub:** https://github.com/BBangNguyen/mywebb  
-**Live:** https://web-production-3318.up.railway.app  
+**Live:** http://mywebb-production.up.railway.app/
 
 **Previous:** Sprint Meeting 2 - Laravel Framework  
 **Next:** Sprint Meeting 4 - Database & Eloquent ORM
