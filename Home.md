@@ -11,8 +11,7 @@ Welcome to the **Laravel Shopping Cart** project documentation! This is a modern
 3. [Phương pháp phát triển](#3-phương-pháp-phát-triển)
 4. [Sprint Review](#4-sprint-review)
 5. [Chức năng hệ thống](#5-chức-năng-hệ-thống)
-6. [Product Backlog](#6-product-backlog)
-8. [Hướng dẫn cài đặt & chạy](#8-hướng-dẫn-cài-đặt--chạy)
+
 
 
 ---
