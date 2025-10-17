@@ -89,15 +89,15 @@ Mỗi Sprint bao gồm các giai đoạn:
 
 ## 4. Sprint Review
 
-| Sprint | Ngày | Nội dung chính |
-|--------|------|----------------|
-| **Sprint 1** | 25-02-2025 | Setup project, database design, Laravel installation |
-| **Sprint 2** | 03-03-2025 | User authentication, product model & migrations |
-| **Sprint 3** | 10-03-2025 | Shopping cart functionality, session management |
-| **Sprint 4** | 01-10-2025 | Product seeding, image management (12 products) |
-| **Sprint 5** | 17-10-2025 | Aiven MySQL integration, database migration |
-| **Sprint 6** | 18-10-2025 | Railway deployment setup, Procfile & nixpacks config |
-| **Sprint 7** | 18-10-2025 | Production deployment, environment variables, live testing |
+| Sprint |Nội dung chính |
+|--------|----------------|
+| **Sprint 1** | Setup project, database design, Laravel installation |
+| **Sprint 2** | User authentication, product model & migrations |
+| **Sprint 3** | Shopping cart functionality, session management |
+| **Sprint 4** | Product seeding, image management (12 products) |
+| **Sprint 5** | Aiven MySQL integration, database migration |
+| **Sprint 6** | Railway deployment setup, Procfile & nixpacks config |
+| **Sprint 7** | Production deployment, environment variables, live testing |
 
 
 ---
