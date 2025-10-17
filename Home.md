@@ -1,4 +1,3 @@
-HOME
 Laravel Shopping Cart - Wiki Home
 
 Welcome to the **Laravel Shopping Cart** project documentation! This is a modern e-commerce web application built with Laravel 11 and powered by Aiven MySQL cloud database.
@@ -13,9 +12,8 @@ Welcome to the **Laravel Shopping Cart** project documentation! This is a modern
 4. [Sprint Review](#4-sprint-review)
 5. [Chức năng hệ thống](#5-chức-năng-hệ-thống)
 6. [Product Backlog](#6-product-backlog)
-7. [Thiết kế hệ thống](#7-thiết-kế-hệ-thống)
 8. [Hướng dẫn cài đặt & chạy](#8-hướng-dẫn-cài-đặt--chạy)
-9. [Demo & Kết quả](#9-demo--kết-quả)
+
 
 ---
 
@@ -35,7 +33,7 @@ Welcome to the **Laravel Shopping Cart** project documentation! This is a modern
 - ✅ Database cloud-based với Aiven MySQL
 
 **🔗 Thông tin dự án:**
-- **Live Demo:** [https://web-production-3318.up.railway.app](https://web-production-3318.up.railway.app)
+- **Live Demo:**
 - **GitHub Repository:** [BBangNguyen/mywebb](https://github.com/BBangNguyen/mywebb)
 - **Production Host:** Railway Platform
 - **Database:** Aiven MySQL Cloud
@@ -87,22 +85,6 @@ Mỗi Sprint bao gồm các giai đoạn:
 4. **Review**: Đánh giá kết quả với stakeholders
 5. **Retrospective**: Rút kinh nghiệm và cải tiến
 
-### Version Control & Collaboration
-- **Git** cho quản lý mã nguồn
-- **GitHub** làm repository trung tâm
-- Branching strategy: `main` branch cho production
-- Commit messages chuẩn: `feat:`, `fix:`, `docs:`, `refactor:`
-
-### Testing Strategy
-- Manual testing cho user flows chính
-- Database testing với migrations & seeders
-- Browser compatibility testing (Chrome, Firefox, Safari)
-- Mobile responsive testing
-
-### CI/CD Pipeline
-- Auto-deploy khi push lên `main` branch
-- Railway tự động build và deploy
-- Environment variables quản lý trên Railway dashboard
 
 ---
 
@@ -118,12 +100,6 @@ Mỗi Sprint bao gồm các giai đoạn:
 | **Sprint 6** | 18-10-2025 | Railway deployment setup, Procfile & nixpacks config |
 | **Sprint 7** | 18-10-2025 | Production deployment, environment variables, live testing |
 
-### Các mốc quan trọng:
-- ✅ **25-02-2025**: Project initialization
-- ✅ **03-03-2025**: Database schema created (users, products, carts tables)
-- ✅ **01-10-2025**: Product catalog with 12 items
-- ✅ **17-10-2025**: Cloud database migration (SQLite → Aiven MySQL)
-- ✅ **18-10-2025**: Production deployment on Railway
 
 ---
 
