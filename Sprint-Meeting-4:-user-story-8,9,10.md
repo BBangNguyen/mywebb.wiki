@@ -4,7 +4,7 @@
 
 ## User Story 8: Migration - Tạo cấu trúc bảng
 
-### 📋 Miêu tả
+###  Miêu tả
 
 **Yêu cầu:** Tạo 2 bảng database:
 - `products`: Lưu sản phẩm (tên, giá, hình, mô tả)
@@ -12,7 +12,7 @@
 
 **Mục tiêu:** Định nghĩa schema, foreign key, hỗ trợ rollback
 
-### 💻 Code tương ứng
+###  Code tương ứng
 
 ```php
 <?php
@@ -95,7 +95,7 @@ php artisan migrate:fresh --seed  # Drop all + migrate + seed
 
 **Mục tiêu:** Thay raw SQL bằng Eloquent, định nghĩa relationships
 
-### 💻 Code tương ứng
+###  Code tương ứng
 
 ```php
 <?php
@@ -136,7 +136,7 @@ class Cart extends Model
 }
 ```
 
-### 📸 Demo
+###  Demo
 
 ```php
 <?php
@@ -203,7 +203,7 @@ class DatabaseSeeder extends Seeder
 }
 ```
 
-### 📸 Demo
+###  Demo
 
 ```powershell
 # Chạy seeder
@@ -223,7 +223,7 @@ php artisan migrate:fresh --seed
 
 ---
 
-## 🔄 Quy trình hoàn chỉnh
+##  Quy trình hoàn chỉnh
 
 ```
 1. Migration → 2. Migrate → 3. Model → 4. Seeder → 5. Eloquent Query
@@ -237,7 +237,7 @@ Product::all()  // Sử dụng trong Controller
 
 ---
 
-## ✅ Tóm tắt Sprint Meeting 4
+##  Tóm tắt Sprint Meeting 4
 
 | User Story | Miêu tả | Command |
 |------------|---------|---------|
