@@ -4,7 +4,7 @@ Welcome to the **Laravel Shopping Cart** project documentation! This is a modern
 
 ---
 
-## 📋 Mục lục (Table of Contents)
+##  Mục lục (Table of Contents)
 
 1. [Giới thiệu về dự án](#1-giới-thiệu-về-dự-án)
 2. [Công nghệ sử dụng](#2-công-nghệ-sử-dụng)
@@ -24,12 +24,12 @@ Welcome to the **Laravel Shopping Cart** project documentation! This is a modern
 - **Hệ thống quản trị (Admin)**: Để quản lý sản phẩm, đơn hàng, và người dùng
 
 Ứng dụng hỗ trợ:
-- ✅ Danh mục sản phẩm đa dạng với 12+ sản phẩm
-- ✅ Giỏ hàng thông minh với tính năng cập nhật real-time
-- ✅ Tìm kiếm và lọc sản phẩm
-- ✅ Quản lý đơn hàng và thanh toán
-- ✅ Giao diện responsive, tương thích mọi thiết bị
-- ✅ Database cloud-based với Aiven MySQL
+-  Danh mục sản phẩm đa dạng với 12+ sản phẩm
+-  Giỏ hàng thông minh với tính năng cập nhật real-time
+-  Tìm kiếm và lọc sản phẩm
+-  Quản lý đơn hàng và thanh toán
+-  Giao diện responsive, tương thích mọi thiết bị
+-  Database cloud-based với Aiven MySQL
 
 **🔗 Thông tin dự án:**
 - **Live Demo:**https://mywebb-production.up.railway.app/
@@ -104,7 +104,7 @@ Mỗi Sprint bao gồm các giai đoạn:
 
 ## 5. Chức năng hệ thống
 
-### 🛍️ Client (Người dùng cuối)
+###  Client (Người dùng cuối)
 
 #### Trang chủ (Homepage)
 - Hiển thị danh sách sản phẩm nổi bật với hình ảnh
@@ -143,20 +143,9 @@ Mỗi Sprint bao gồm các giai đoạn:
 - Xác nhận và hoàn tất đặt hàng
 - Lưu thông tin vào database
 
-### 👨‍💼 Admin (Quản trị viên)
-
-#### Dashboard
-- Tổng quan thống kê:
-  - Số lượng sản phẩm
-  - Số đơn hàng
-  - Số người dùng
-  - Doanh thu (placeholder)
-
-#### Quản lý Sản phẩm (Products)
-
 ---
 
-## 💻 System Requirements
+##  System Requirements
 
 ### Minimum Requirements
 ```
@@ -178,7 +167,7 @@ Windows 11 / macOS / Linux
 
 ---
 
-## 📥 Installation Guide
+##  Installation Guide
 
 ### 1. Clone Repository
 ```bash
