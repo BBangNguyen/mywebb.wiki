@@ -263,7 +263,7 @@ class CartController extends Controller
 }
 ```
 
-### 📸 Demo
+###  Demo
 
 **Tạo Controller bằng Artisan:**
 
@@ -305,7 +305,7 @@ Response: Hiển thị giỏ hàng với thông báo "Đã thêm vào giỏ hàn
 
 ## User Story 7: View - Hiển thị giao diện
 
-### 📋 Miêu tả
+###  Miêu tả
 
 **Yêu cầu:** Tạo các View (Blade templates) để hiển thị giao diện:
 
