@@ -4,7 +4,7 @@
 
 ## User Story 5: Route - Định nghĩa URL
 
-### 📋 Miêu tả
+###  Miêu tả
 
 **Yêu cầu:** Thiết lập hệ thống routing cho Shopping Cart, bao gồm:
 - Route hiển thị danh sách sản phẩm (trang chủ)
@@ -17,7 +17,7 @@
 - Đặt tên routes để dễ sử dụng
 - Hỗ trợ route parameters (id sản phẩm, id giỏ hàng)
 
-### 💻 Code tương ứng
+###  Code tương ứng
 
 ```php
 <?php
@@ -51,7 +51,7 @@ Route::get('/checkout', [CartController::class, 'checkout'])->name('checkout');
 - `->name()` - Đặt tên route để sử dụng trong view/controller
 - `{id}` - Route parameter (ID động)
 
-### 📸 Demo
+###  Demo
 
 **Xem danh sách routes:**
 
@@ -87,7 +87,7 @@ GET|HEAD   /checkout           checkout          CartController@checkout
 
 ## User Story 6: Controllers - Xử lý logic nghiệp vụ
 
-### 📋 Miêu tả
+###  Miêu tả
 
 **Yêu cầu:** Tạo Controllers để xử lý các chức năng chính:
 
@@ -107,7 +107,7 @@ GET|HEAD   /checkout           checkout          CartController@checkout
 - Tương tác với Model để query database
 - Xử lý request và trả về response phù hợp
 
-### 💻 Code tương ứng
+###  Code tương ứng
 
 **1. ProductController**
 
@@ -327,7 +327,7 @@ Response: Hiển thị giỏ hàng với thông báo "Đã thêm vào giỏ hàn
 - Hiển thị thông báo success/error
 - Responsive và user-friendly
 
-### 💻 Code tương ứng
+###  Code tương ứng
 
 **1. Trang chủ - Danh sách sản phẩm**
 
@@ -356,7 +356,7 @@ Response: Hiển thị giỏ hàng với thông báo "Đã thêm vào giỏ hàn
         <div class="search-box">
             <form action="{{ route('search') }}" method="GET">
                 <input type="text" name="search" placeholder="Tìm kiếm sản phẩm...">
-                <button type="submit">🔍 Tìm</button>
+                <button type="submit"> Tìm</button>
             </form>
         </div>
         
@@ -383,7 +383,7 @@ Response: Hiển thị giỏ hàng với thông báo "Đã thêm vào giỏ hàn
                         <input type="hidden" name="product_id" value="{{ $product->id }}">
                         <input type="hidden" name="quantity" value="1">
                         <button type="submit" class="btn-add-cart">
-                            🛒 Thêm vào giỏ
+                             Thêm vào giỏ
                         </button>
                     </form>
                 </div>
@@ -410,7 +410,7 @@ Response: Hiển thị giỏ hàng với thông báo "Đã thêm vào giỏ hàn
 </head>
 <body>
     <div class="container">
-        <h1>🛒 Giỏ hàng của bạn</h1>
+        <h1> Giỏ hàng của bạn</h1>
         
         {{-- Thông báo thành công --}}
         @if(session('success'))
